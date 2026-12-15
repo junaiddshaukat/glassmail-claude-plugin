@@ -1,6 +1,6 @@
 # Glassmail for Claude
 
-![Glassmail](logo.png)
+![Glassmail](.claude-plugin/icon.png)
 
 Your email in Claude, straight from [Glassmail](https://glassmail.app), the mail app for Mac. Ask Claude what needs a reply today, who hasn't answered you, what a long thread says, or to find last month's invoice. Claude can also ask to archive, star, snooze, label or draft, and Glassmail asks you before anything changes.
 
@@ -10,7 +10,7 @@ It works with every account in Glassmail: Gmail, Outlook, iCloud, Yahoo, Fastmai
 
 This plugin connects Claude to the Glassmail app on your Mac and nothing else.
 
-- **What it runs:** one program, the Glassmail app already installed on your Mac (`/Applications/Glassmail.app/Contents/MacOS/Glassmail --mcp`). It's a local MCP server that talks to Claude over standard input and output. The plugin contains no code of its own: just this configuration, a short skill that tells Claude how to use the tools well, and a logo.
+- **What it runs:** a 10-line shell script, [`scripts/glassmail-mcp.sh`](scripts/glassmail-mcp.sh), that starts the Glassmail app already installed on your Mac (`/Applications/Glassmail.app/Contents/MacOS/Glassmail --mcp`). That's a local MCP server that talks to Claude over standard input and output. Besides the script, the plugin is this configuration, a short skill that tells Claude how to use the tools well, and a logo.
 - **What it sends, and where:** the Glassmail program reads your mailbox stored on your Mac and answers Claude's requests. It makes no network requests of its own: no Glassmail server, no analytics, no other service. If an email's text isn't on your Mac yet, the Glassmail app downloads it from your own mail provider, the same as when you open that email. The mail Claude reads goes to Claude, which sends it to Anthropic to write its answers, as with anything you show Claude. Anthropic's privacy policy covers that part.
 - **What it fetches:** nothing. Nothing is downloaded or installed.
 - **Read-only by default:** the server opens your mailbox without write access. It can't send or delete mail. Archiving, starring, snoozing, labels, rules and drafts happen only if you turn on "Let AI agents make changes" in Glassmail, and then Glassmail asks you to allow or deny each request, with Undo.

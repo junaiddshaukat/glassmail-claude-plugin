@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "glassmail": {
-      "command": "/Applications/Glassmail.app/Contents/MacOS/Glassmail",
-      "args": ["--mcp"]
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/scripts/glassmail-mcp.sh"]
     }
   }
 }

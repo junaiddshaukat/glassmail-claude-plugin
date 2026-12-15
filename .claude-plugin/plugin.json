@@ -21,12 +21,9 @@
     "mac",
     "local"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/junaiddshaukat/glassmail-claude-plugin#readme",
   "supportUrl": "https://glassmail.app/support",
   "privacyPolicyUrl": "https://glassmail.app/privacy",
-  "termsOfServiceUrl": "https://glassmail.app/terms",
-  "network": {
-    "hosts": []
-  }
+  "termsOfServiceUrl": "https://glassmail.app/terms"
 }
