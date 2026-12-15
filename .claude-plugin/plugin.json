@@ -1,0 +1,32 @@
+{
+  "name": "glassmail",
+  "displayName": "Glassmail",
+  "version": "1.0.0",
+  "description": "Your email in Claude, straight from the Glassmail app on your Mac. Search, read and summarise mail, and ask to archive, star or draft. Mail goes from your Mac to Claude only, with no Glassmail server in between.",
+  "author": {
+    "name": "Glassmail",
+    "url": "https://glassmail.app"
+  },
+  "homepage": "https://glassmail.app",
+  "repository": "https://github.com/junaiddshaukat/glassmail-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "mail",
+    "gmail",
+    "outlook",
+    "icloud",
+    "imap",
+    "inbox",
+    "mac",
+    "local"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://github.com/junaiddshaukat/glassmail-claude-plugin#readme",
+  "supportUrl": "https://glassmail.app/support",
+  "privacyPolicyUrl": "https://glassmail.app/privacy",
+  "termsOfServiceUrl": "https://glassmail.app/terms",
+  "network": {
+    "hosts": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "glassmail-app",
+  "description": "The Glassmail plugin: your email in Claude, from the Glassmail app on your Mac.",
+  "owner": { "name": "Glassmail", "url": "https://glassmail.app" },
+  "plugins": [
+    { "name": "glassmail", "source": "./", "description": "Your email in Claude, from the Glassmail app on your Mac." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glassmail": {
+      "command": "/Applications/Glassmail.app/Contents/MacOS/Glassmail",
+      "args": ["--mcp"]
+    }
+  }
+}
